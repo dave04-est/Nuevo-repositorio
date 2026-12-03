@@ -1,8 +1,8 @@
 def test_login(user:, password:):
-    if user == "admin" and password == "1234":
-        print("success")
+    if user == "admin" and password == "1234"
+        print ("login success")
     else:
-        print("failed")
+        print ("login failed")
 
-test_login("admin", "1234")
-test_login("user", "0000")
+test_login(user: "admin" , password: "1234")
+test_login(user: "user" , password: "0000")
